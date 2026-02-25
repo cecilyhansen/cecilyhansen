@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I am a Conservation Biology major and Statistics minor at St. Lawrence Univeristy in Canton, NY. 
+
+I am a member of the Women's Rowing Team, Omicron Delta Kappa, One Love, and serve as the New Member Educator of my sorority, Chi Omega. 
+
+I recently studied abroad in Australia studying coral reef ecology and aquaculture. I am interested in pursuing a career in conservation and utilizing R Studio to carry out statistical analyses and data visualization for conservation efforts. 
+
 <!--
 **cecilyhansen/cecilyhansen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
